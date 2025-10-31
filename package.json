@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "start": "nodemon --env-file=.env src/index.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongodb": "^6.20.0",
+    "mongoose": "^8.19.1",
+    "nodemon": "^3.1.10"
+  }
+}
